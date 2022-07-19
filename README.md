@@ -3,7 +3,7 @@
 This repository contains the code for camera pose refinement by minimizing an ellipse-ellipse reprojection error. We propose our own ellipse-ellpise cost which has nice properties for this problem and compare it with other existing metrics. We also predict uncertainty corresponding to the objects elliptic detections and use it to weight the contribution of each object during the optimization.
 
 ## Related Publications
-- **Level Set-Based Camera Pose Estimation From Multiple 2D/3D Ellipse-Ellipsoid Correspondences.** Matthieu Zins, Gilles Simon, Marie-Odile Berger, *International Conference on Intelligent Robots and Systems (IROS 2022).* (paper coming soon) | [Video](https://youtu.be/TxtsvlMDxbM)
+- **Level Set-Based Camera Pose Estimation From Multiple 2D/3D Ellipse-Ellipsoid Correspondences.** Matthieu Zins, Gilles Simon, Marie-Odile Berger, *International Conference on Intelligent Robots and Systems (IROS 2022).* [Paper](http://arxiv.org/abs/2207.07953) | [Video](https://youtu.be/TxtsvlMDxbM)
 
 
 
