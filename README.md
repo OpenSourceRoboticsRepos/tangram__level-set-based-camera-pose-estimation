@@ -83,12 +83,13 @@ We provide:
 
 ### Pre-trained weights
 
+Trained models object detection and ellipse prediction (with or without uncertainty) can be found at: [https://dorel.univ-lorraine.fr/dataset.xhtml?persistentId=doi:10.12763/N6LHZF](https://dorel.univ-lorraine.fr/dataset.xhtml?persistentId=doi:10.12763/N6LHZF)
 
 |name| description |
 |---|---|
-|[Detectron](https://bul.univ-lorraine.fr/index.php/s/FakkYspCSimnDTr)| pre-trained weights for object detection on the Chess scene. |
-|[3D-aware ellipse prediction](https://bul.univ-lorraine.fr/index.php/s/45gY6Ee67Beyikj)| pre-trained weights for ellipse prediction on the Chess scene. |
-|[3D-aware ellipse prediction with uncertainty](https://bul.univ-lorraine.fr/index.php/s/XWwTmiTzWx234qA)| pre-trained weights for ellipse prediction with uncertainty on the Chess scene. |
+|[Detectron](https://dorel.univ-lorraine.fr/api/access/datafile/:persistentId?persistentId=doi:10.12763/N6LHZF/XHPPLU)| pre-trained weights for object detection on the Chess scene. |
+|[3D-aware ellipse prediction](https://dorel.univ-lorraine.fr/api/access/datafile/:persistentId?persistentId=doi:10.12763/N6LHZF/C65NAL)| pre-trained weights for ellipse prediction on the Chess scene. |
+|[3D-aware ellipse prediction with uncertainty](https://dorel.univ-lorraine.fr/api/access/datafile/:persistentId?persistentId=doi:10.12763/N6LHZF/2E0IMK)| pre-trained weights for ellipse prediction with uncertainty on the Chess scene. |
 
 
 
